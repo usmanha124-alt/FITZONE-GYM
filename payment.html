@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment | FITZONE</title>
+
+<link rel="stylesheet" href="payment.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>FITZONE</h2>
+
+<a href="dashboard.html">← Dashboard</a>
+
+</header>
+
+<section class="payment">
+
+<div class="payment-box">
+
+<h1>Membership Payment</h1>
+
+<p>Select your payment method</p>
+
+<div class="plans">
+
+<div class="plan">
+<h3>Basic</h3>
+<h2>Rs. 4,000</h2>
+</div>
+
+<div class="plan">
+<h3>Standard</h3>
+<h2>Rs. 6,000</h2>
+</div>
+
+<div class="plan">
+<h3>Premium</h3>
+<h2>Rs. 10,000</h2>
+</div>
+
+</div>
+
+<form id="paymentForm">
+
+<input
+type="text"
+placeholder="Card Holder Name"
+required>
+
+<input
+type="text"
+placeholder="Card Number"
+maxlength="16"
+required>
+
+<div class="row">
+
+<input
+type="text"
+placeholder="MM/YY"
+required>
+
+<input
+type="password"
+placeholder="CVV"
+maxlength="3"
+required>
+
+</div>
+
+<select id="method">
+
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>JazzCash</option>
+<option>EasyPaisa</option>
+
+</select>
+
+<button type="submit">
+
+Pay Now
+
+</button>
+
+</form>
+
+<div id="paymentMsg"></div>
+
+</div>
+
+</section>
+
+<script src="payment.js"></script>
+
+</body>
+</html>

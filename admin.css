@@ -1,0 +1,222 @@
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+/* =========================
+HEADER
+========================= */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:#111;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+header h2{
+
+    font-size:28px;
+    letter-spacing:2px;
+
+}
+
+header button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#fff;
+
+    color:#000;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+header button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* =========================
+CARDS
+========================= */
+
+.dashboard{
+
+    width:90%;
+    max-width:1300px;
+
+    margin:50px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:#181818;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:white;
+
+}
+
+.card h3{
+
+    color:#aaa;
+
+    margin-bottom:15px;
+
+}
+
+.card h1{
+
+    font-size:40px;
+
+}
+
+/* =========================
+TABLE
+========================= */
+
+.table-box{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:40px auto;
+
+    background:#181818;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.table-box h2{
+
+    margin-bottom:25px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+table th{
+
+    background:#222;
+
+    padding:15px;
+
+    text-align:left;
+
+}
+
+table td{
+
+    padding:15px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+table tr:hover{
+
+    background:#202020;
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+header{
+
+padding:20px;
+
+}
+
+header h2{
+
+font-size:22px;
+
+}
+
+.card h1{
+
+font-size:30px;
+
+}
+
+.table-box{
+
+overflow-x:auto;
+
+}
+
+table{
+
+min-width:600px;
+
+}
+
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | FITZONE GYM</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>FITZONE</h2>
+    </div>
+
+    <a href="index.html" class="back-btn">← Back Home</a>
+
+</header>
+
+<section class="login">
+
+    <div class="login-box">
+
+        <h1>Welcome Back</h1>
+
+        <p>Login to your FITZONE account.</p>
+
+        <form id="loginForm">
+
+            <input
+            type="email"
+            id="email"
+            placeholder="Email Address"
+            required>
+
+            <div class="password-box">
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+                <span id="togglePassword">👁️</span>
+
+            </div>
+
+            <label class="remember">
+
+                <input type="checkbox" id="remember">
+
+                Remember Me
+
+            </label>
+
+            <button type="submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <div id="loginMsg"></div>
+
+        <div class="links">
+
+            <a href="signup.html">Create Account</a>
+
+            <a href="forgot.html">Forgot Password?</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="login.js"></script>
+
+</body>
+</html>

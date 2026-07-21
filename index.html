@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITZONE GYM</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+
+    <a href="index.html" class="logo">FITZONE</a>
+
+    <nav class="navbar" id="navMenu">
+
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#membership">Membership</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="header-right">
+
+        <a href="login.html" class="login-btn">Login</a>
+
+        <a href="signup.html" class="signup-btn">Sign Up</a>
+
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        ☰
+    </div>
+
+</header>
+<!-- ================= HERO ================= -->
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <!-- Slide 1 -->
+    <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80" alt="Gym 1">
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" alt="Gym 2">
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1600&q=80" alt="Gym 3">
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            🔥 #1 Premium Fitness Club
+        </span>
+
+        <h1>
+            BUILD YOUR <br>
+            DREAM BODY
+        </h1>
+
+        <p>
+            Transform your body with professional trainers,
+            premium equipment and personalized workout plans.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="signup.html" class="btn-primary">
+                Join Now
+            </a>
+
+            <a href="#about" class="btn-secondary">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Arrows -->
+
+    <button class="arrow left">&#10094;</button>
+
+    <button class="arrow right">&#10095;</button>
+
+    <!-- Dots -->
+
+    <div class="dots"></div>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=900" alt="Gym">
+
+    </div>
+
+    <div class="about-content">
+
+        <span class="section-tag">
+            ABOUT US
+        </span>
+
+        <h2>
+            Train Smarter <br>
+            Become Stronger
+        </h2>
+
+        <p>
+            FITZONE GYM provides world-class equipment,
+            certified trainers and personalized workout
+            programs to help you achieve your dream body.
+        </p>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+
+                <h3>🏋 Modern Equipment</h3>
+
+                <p>
+                    Premium machines for every workout.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>💪 Expert Trainers</h3>
+
+                <p>
+                    Certified coaches with years of experience.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>🔥 Fat Loss Plans</h3>
+
+                <p>
+                    Personalized plans for every member.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>⏰ 24/7 Access</h3>
+
+                <p>
+                    Train anytime without limits.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= BMI CALCULATOR ================= -->
+
+<section id="bmi" class="bmi">
+
+    <h2 class="title">BMI Calculator</h2>
+
+    <p class="subtitle">
+        Calculate your Body Mass Index and know your fitness level.
+    </p>
+
+    <div class="bmi-container">
+
+        <div class="bmi-form">
+
+            <div class="input-box">
+                <label>Height (cm)</label>
+                <input type="number" id="height" placeholder="Enter Height">
+            </div>
+
+            <div class="input-box">
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" placeholder="Enter Weight">
+            </div>
+
+            <div class="btn-group">
+                <button onclick="calculateBMI()">Calculate BMI</button>
+
+                <button class="reset-btn" onclick="resetBMI()">
+                    Reset
+                </button>
+            </div>
+
+        </div>
+
+        <div class="bmi-result">
+
+            <h3>Your Result</h3>
+
+            <h1 id="bmiValue">0.0</h1>
+
+            <h2 id="bmiStatus">--</h2>
+
+            <p id="bmiTip">
+                Enter your height and weight to calculate BMI.
+            </p>
+
+            <div class="ideal-weight">
+
+                <h4>Ideal Weight Range</h4>
+<div class="progress-wrapper">
+
+    <div class="progress">
+
+        <div class="progress-fill"></div>
+
+    </div>
+
+</div>
+                <span id="idealWeight">--</span>
+
+            </div>
+
+            <div class="last-check">
+
+                <h4>Last Checked</h4>
+
+                <span id="lastDate">--</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CALORIES CALCULATOR ================= -->
+
+<section class="calories" id="calories">
+
+    <h2 class="title">Calories Calculator</h2>
+
+    <p class="subtitle">
+        Estimate your daily calorie requirement based on your body and activity.
+    </p>
+
+    <div class="calorie-container">
+
+        <div class="calorie-form">
+
+            <div class="input-box">
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Enter Age">
+            </div>
+
+            <div class="input-box">
+                <label>Height (cm)</label>
+                <input type="number" id="calHeight" placeholder="Enter Height">
+            </div>
+
+            <div class="input-box">
+                <label>Weight (kg)</label>
+                <input type="number" id="calWeight" placeholder="Enter Weight">
+            </div>
+
+            <div class="input-box">
+                <label>Gender</label>
+
+                <select id="gender">
+
+                    <option value="">Select</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Activity Level</label>
+
+                <select id="activity">
+
+                    <option value="1.2">Little / No Exercise</option>
+
+                    <option value="1.375">Light Exercise</option>
+
+                    <option value="1.55">Moderate Exercise</option>
+
+                    <option value="1.725">Heavy Exercise</option>
+
+                    <option value="1.9">Athlete</option>
+
+                </select>
+
+            </div>
+
+            <button onclick="calculateCalories()">
+
+                Calculate Calories
+
+            </button>
+
+        </div>
+
+        <div class="calorie-result">
+
+            <h3>Daily Calories</h3>
+
+            <h1 id="caloriesResult">0 kcal</h1>
+
+            <p id="calorieTip">
+
+                Enter your information.
+
+            </p>
+
+        </div>
+
+    </div>
+<div class="calorie-info">
+
+    <div class="info-card">
+        <h4>Weight Loss</h4>
+        <span id="lossCalories">0 kcal</span>
+    </div>
+
+    <div class="info-card">
+        <h4>Maintain</h4>
+        <span id="maintainCalories">0 kcal</span>
+    </div>
+
+    <div class="info-card">
+        <h4>Weight Gain</h4>
+        <span id="gainCalories">0 kcal</span>
+    </div>
+
+</div>
+</section>
+<!-- ================= MEMBERSHIP ================= -->
+
+<section class="membership" id="membership">
+
+    <span class="section-tag">MEMBERSHIP</span>
+
+    <h2>Choose Your Plan</h2>
+
+    <p>Pick the membership that suits your fitness goals.</p>
+
+    <div class="plans">
+
+        <div class="plan">
+
+            <h3>Basic</h3>
+
+            <h1>$19</h1>
+
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Cardio Area</li>
+                <li>✔ Locker Facility</li>
+                <li>✔ Free WiFi</li>
+            </ul>
+
+            <a href="join.html" class="plan-btn">Join Now</a>
+
+        </div>
+
+        <div class="plan popular">
+
+            <span class="popular-tag">POPULAR</span>
+
+            <h3>Premium</h3>
+
+            <h1>$39</h1>
+
+            <ul>
+                <li>✔ Full Gym Access</li>
+                <li>✔ Personal Trainer</li>
+                <li>✔ Diet Plan</li>
+                <li>✔ Supplement Guide</li>
+                <li>✔ Free T-Shirt</li>
+            </ul>
+
+            <a href="join.html" class="plan-btn">Join Now</a>
+
+        </div>
+
+        <div class="plan">
+
+            <h3>Elite</h3>
+
+            <h1>$69</h1>
+
+            <ul>
+                <li>✔ VIP Access</li>
+                <li>✔ Personal Coach</li>
+                <li>✔ Unlimited Classes</li>
+                <li>✔ Nutrition Guide</li>
+            </ul>
+
+            <a href="join.html" class="plan-btn">Join Now</a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+     DIET PLANNER
+=========================== -->
+
+<section class="diet" id="diet">
+
+    <h2 class="title">Diet Planner</h2>
+
+    <p class="subtitle">
+        Select your fitness goal and get a recommended daily meal plan.
+    </p>
+
+    <div class="diet-tabs">
+
+        <button class="diet-btn active" data-plan="loss">
+            Weight Loss
+        </button>
+
+        <button class="diet-btn" data-plan="gain">
+            Muscle Gain
+        </button>
+
+        <button class="diet-btn" data-plan="maintain">
+            Maintain
+        </button>
+
+    </div>
+
+    <div class="diet-card">
+
+        <div class="meal">
+            <h3>🍳 Breakfast</h3>
+            <p id="breakfast">
+                Oats, Boiled Eggs & Green Tea
+            </p>
+        </div>
+
+        <div class="meal">
+            <h3>🍗 Lunch</h3>
+            <p id="lunch">
+                Grilled Chicken, Brown Rice & Salad
+            </p>
+        </div>
+
+        <div class="meal">
+            <h3>🍎 Snacks</h3>
+            <p id="snacks">
+                Apple & Almonds
+            </p>
+        </div>
+
+        <div class="meal">
+            <h3>🍽️ Dinner</h3>
+            <p id="dinner">
+                Fish, Vegetables & Soup
+            </p>
+        </div>
+
+        <div class="meal">
+            <h3>💧 Water Intake</h3>
+            <p id="water">
+                3 Liters Daily
+            </p>
+        </div>
+
+        <div class="meal">
+            <h3>💡 Nutrition Tip</h3>
+            <p id="tip">
+                Eat every 3–4 hours and stay hydrated.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+     WORKOUT PLANNER
+=========================== -->
+
+<section class="workout" id="workout">
+
+    <h2 class="title">Workout Planner</h2>
+
+    <p class="subtitle">
+        Choose your workout split and follow a professional training routine.
+    </p>
+
+    <div class="workout-tabs">
+
+        <button class="workout-btn active" data-workout="chest">
+            Chest
+        </button>
+
+        <button class="workout-btn" data-workout="back">
+            Back
+        </button>
+
+        <button class="workout-btn" data-workout="legs">
+            Legs
+        </button>
+
+        <button class="workout-btn" data-workout="shoulders">
+            Shoulders
+        </button>
+
+        <button class="workout-btn" data-workout="arms">
+            Arms
+        </button>
+
+        <button class="workout-btn" data-workout="cardio">
+            Cardio
+        </button>
+
+    </div>
+
+    <div class="workout-card">
+
+        <div class="exercise">
+            <h3>🏋 Main Exercise</h3>
+            <p id="exercise1">Bench Press - 4 × 10</p>
+        </div>
+
+        <div class="exercise">
+            <h3>💪 Secondary Exercise</h3>
+            <p id="exercise2">Incline Dumbbell Press - 3 × 12</p>
+        </div>
+
+        <div class="exercise">
+            <h3>🔥 Finisher</h3>
+            <p id="exercise3">Push Ups - 3 × Failure</p>
+        </div>
+
+        <div class="exercise">
+            <h3>⏱ Duration</h3>
+            <p id="duration">60 Minutes</p>
+        </div>
+
+        <div class="exercise">
+            <h3>🔥 Calories Burn</h3>
+            <p id="burn">500 kcal</p>
+        </div>
+
+        <div class="exercise">
+            <h3>📈 Difficulty</h3>
+            <p id="level">Intermediate</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+     FITNESS CHALLENGE
+=========================== -->
+
+<section class="challenge" id="challenge">
+
+    <h2 class="title">30 Days Fitness Challenge</h2>
+
+    <p class="subtitle">
+        Complete one workout every day and track your progress.
+    </p>
+
+    <div class="challenge-card">
+
+        <div class="challenge-header">
+
+            <h3>Current Progress</h3>
+
+            <span id="progressText">Day 0 / 30</span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div id="progressFill" class="progress-fill"></div>
+
+        </div>
+
+        <div class="challenge-stats">
+
+            <div class="stat-box">
+
+                <h4>Completed</h4>
+
+                <span id="completedDays">0</span>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h4>Remaining</h4>
+
+                <span id="remainingDays">30</span>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h4>Streak</h4>
+
+                <span id="streakCount">0 🔥</span>
+
+            </div>
+
+        </div>
+
+        <button id="completeDay" class="challenge-btn">
+
+            ✅ Complete Today
+
+        </button>
+
+        <button id="resetChallenge" class="challenge-reset">
+
+            Reset Challenge
+
+        </button>
+
+        <div class="challenge-message">
+
+            <p id="challengeMessage">
+
+                Start your fitness journey today!
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CLASSES ================= -->
+
+<section class="classes" id="classes">
+
+    <span class="section-tag">OUR CLASSES</span>
+
+    <h2>Train With The Best Programs</h2>
+
+    <p>
+        Choose a program that matches your fitness goals and start transforming yourself today.
+    </p>
+
+    <div class="classes-container">
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+
+            <h3>Strength Training</h3>
+
+            <p>
+                Build muscle, increase strength and improve endurance with professional guidance.
+            </p>
+
+        </div>
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+            <h3>Fat Loss</h3>
+
+            <p>
+                Burn calories through high intensity workouts and personalized fitness plans.
+            </p>
+
+        </div>
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+
+            <h3>Boxing</h3>
+
+            <p>
+                Improve speed, stamina and self-defense skills with expert boxing coaches.
+            </p>
+
+        </div>
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+
+            <h3>Yoga</h3>
+
+            <p>
+                Improve flexibility, balance and mental wellness with guided yoga sessions.
+            </p>
+
+        </div>
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+
+            <h3>Cardio</h3>
+
+            <p>
+                Increase stamina and heart health using modern cardio equipment.
+            </p>
+
+        </div>
+
+        <div class="class-card">
+
+            <div class="class-icon"></div>
+
+            <h3>Personal Training</h3>
+
+            <p>
+                One-on-one coaching designed specifically for your body and goals.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= TRAINERS ================= -->
+
+<section class="trainers" id="trainers">
+
+    <span class="section-tag">OUR TRAINERS</span>
+
+    <h2>Meet Our Professional Trainers</h2>
+
+    <p>
+        Certified coaches ready to help you achieve your fitness goals.
+    </p>
+
+    <div class="trainer-container">
+
+        <div class="trainer-card">
+
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600" alt="Trainer">
+
+            <div class="trainer-info">
+
+                <h3>John Smith</h3>
+
+                <span>Strength Coach</span>
+
+                <div class="trainer-social">
+
+                    <a href="#">Facebook</a>
+
+                    <a href="#">Instagram</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="trainer-card">
+
+            <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=600" alt="Trainer">
+
+            <div class="trainer-info">
+
+                <h3>David Lee</h3>
+
+                <span>Fitness Trainer</span>
+
+                <div class="trainer-social">
+
+                    <a href="#">Facebook</a>
+
+                    <a href="#">Instagram</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="trainer-card">
+
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600" alt="Trainer">
+
+            <div class="trainer-info">
+
+                <h3>Michael Jordan</h3>
+
+                <span>Bodybuilding Coach</span>
+
+                <div class="trainer-social">
+
+                    <a href="#">Facebook</a>
+
+                    <a href="#">Instagram</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials" id="reviews">
+
+    <span class="section-tag">TESTIMONIALS</span>
+
+    <h2>What Our Members Say</h2>
+
+    <p>
+        Real stories from people who transformed their lives at FITZONE.
+    </p>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "Amazing gym! Trainers are very supportive and the environment is perfect for workouts."
+            </p>
+
+            <div class="client">
+
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+
+                <div>
+
+                    <h3>Ahmed Ali</h3>
+
+                    <span>Member</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "The equipment is modern and I achieved my fitness goals much faster than expected."
+            </p>
+
+            <div class="client">
+
+                <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Client">
+
+                <div>
+
+                    <h3>Sara Khan</h3>
+
+                    <span>Premium Member</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "Professional coaches, clean gym and a great atmosphere. Highly recommended!"
+            </p>
+
+            <div class="client">
+
+                <img src="https://randomuser.me/api/portraits/men/51.jpg" alt="Client">
+
+                <div>
+
+                    <h3>Usman Raza</h3>
+
+                    <span>Elite Member</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= COUNTER ================= -->
+
+<section class="counter">
+
+    <div class="counter-box">
+
+        <h2 class="count" data-target="500">0</h2>
+
+        <p>Happy Members</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2 class="count" data-target="25">0</h2>
+
+        <p>Expert Trainers</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2 class="count" data-target="12">0</h2>
+
+        <p>Years Experience</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2 class="count" data-target="98">0</h2>
+
+        <p>Success Rate %</p>
+
+    </div>
+
+</section>
+<!--=========================
+        GALLERY
+==========================-->
+
+<section class="gallery" id="gallery">
+
+    <div class="section-title">
+
+        <h2>Our Gallery</h2>
+
+        <p>
+            Experience the energy, passion and transformation inside FITZONE.
+        </p>
+
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=800&q=80">
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section class="achievements" id="achievements">
+
+    <span class="section-tag">OUR ACHIEVEMENTS</span>
+
+    <h2>Why People Trust FITZONE</h2>
+
+    <p>
+        Our journey is built on dedication, excellence, and real results.
+    </p>
+
+    <div class="achievement-container">
+
+        <div class="achievement-card">
+
+            <div class="achievement-icon">🏆</div>
+
+            <h3>15+</h3>
+
+            <p>Years of Experience</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <div class="achievement-icon">💪</div>
+
+            <h3>5000+</h3>
+
+            <p>Happy Members</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <div class="achievement-icon">🥇</div>
+
+            <h3>120+</h3>
+
+            <p>Championship Winners</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <div class="achievement-icon">⭐</div>
+
+            <h3>4.9/5</h3>
+
+            <p>Customer Rating</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FAQ ================= -->
+
+<section class="faq" id="faq">
+
+    <span class="section-tag">FAQ</span>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Do I get a free trial?
+            </button>
+
+            <div class="faq-answer">
+                <p>Yes, every new member gets one free trial session.</p>
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Are trainers certified?
+            </button>
+
+            <div class="faq-answer">
+                <p>Yes, all our trainers are certified professionals.</p>
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Is parking available?
+            </button>
+
+            <div class="faq-answer">
+                <p>Yes, free parking is available for all members.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <span class="section-tag">CONTACT US</span>
+
+    <h2>Let's Start Your Fitness Journey</h2>
+
+    <p>
+        Have questions? Fill out the form and we'll get back to you soon.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Left Side -->
+
+        <div class="contact-info">
+
+            <h3>Get In Touch</h3>
+
+            <p>📍 Lahore, Pakistan</p>
+
+            <p>📞 +92 300 1234567</p>
+
+            <p>📧 info@fitzonegym.com</p>
+
+            <p>🕒 Mon - Sat : 6:00 AM - 11:00 PM</p>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <form id="form" class="contact-form">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <input type="text" id="subject" placeholder="Subject">
+
+            <textarea id="message" rows="6" placeholder="Write your message..."></textarea>
+
+            <button type="submit" id="button">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>FITZONE</h2>
+
+            <p>
+
+                Train Hard. Stay Strong.
+                Build your dream body with
+                professional trainers and modern equipment.
+
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#membership">Membership</a>
+
+            <a href="#classes">Classes</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Programs</h3>
+
+            <a href="#">Weight Loss</a>
+
+            <a href="#">Bodybuilding</a>
+
+            <a href="#">Cardio</a>
+
+            <a href="#">Personal Training</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Follow Us</h3>
+
+            <a href="#">Facebook</a>
+
+            <a href="#">Instagram</a>
+
+            <a href="#">YouTube</a>
+
+            <a href="#">TikTok</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 FITZONE GYM | All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- WhatsApp -->
+
+<a href="https://wa.me/923001234567"
+class="whatsapp-button"
+target="_blank">
+
+💬
+
+</a>
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+
+↑
+
+</button>
+<script src="script.js"></script>
+
+</body>
+</html>

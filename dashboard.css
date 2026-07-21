@@ -1,0 +1,290 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#0a0a0a;
+    color:white;
+
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:#111;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    position:sticky;
+    top:0;
+    z-index:100;
+
+}
+
+header h2{
+
+    font-size:30px;
+    letter-spacing:2px;
+
+}
+
+header button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    background:white;
+
+    color:black;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+header button:hover{
+
+    background:#d9d9d9;
+
+}
+
+/* ===========================
+DASHBOARD
+=========================== */
+
+.dashboard{
+
+    padding:60px 8%;
+
+}
+
+/* ===========================
+WELCOME CARD
+=========================== */
+
+.welcome-card{
+
+    background:#181818;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    margin-bottom:40px;
+
+}
+
+.welcome-card h1{
+
+    font-size:40px;
+
+    margin-bottom:10px;
+
+}
+
+.welcome-card p{
+
+    color:#bdbdbd;
+
+}
+
+/* ===========================
+CARDS
+=========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:#181818;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:white;
+
+    box-shadow:0 15px 35px rgba(255,255,255,.08);
+
+}
+
+.card h3{
+
+    color:#aaa;
+
+    margin-bottom:15px;
+
+}
+
+.card h2{
+
+    font-size:32px;
+
+}
+
+/* ===========================
+PROGRESS
+=========================== */
+
+.progress{
+
+    margin-top:60px;
+
+    background:#181818;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.progress h2{
+
+    margin-bottom:25px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:18px;
+
+    background:#333;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:75%;
+
+    height:100%;
+
+    background:white;
+
+    border-radius:30px;
+
+    animation:progress 2s ease;
+
+}
+
+.progress p{
+
+    margin-top:18px;
+
+    color:#ccc;
+
+}
+
+@keyframes progress{
+
+    from{
+
+        width:0;
+
+    }
+
+    to{
+
+        width:75%;
+
+    }
+
+}
+
+/* ===========================
+MOBILE
+=========================== */
+
+@media(max-width:991px){
+
+.cards{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+
+padding:18px;
+
+}
+
+header h2{
+
+font-size:24px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.welcome-card h1{
+
+font-size:30px;
+
+}
+
+.dashboard{
+
+padding:30px 20px;
+
+}
+
+}

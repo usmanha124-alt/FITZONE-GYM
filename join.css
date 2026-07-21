@@ -1,0 +1,250 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    width:100%;
+    padding:20px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    background:#111;
+
+}
+
+header h2{
+
+    font-size:30px;
+    letter-spacing:2px;
+
+}
+
+header a{
+
+    text-decoration:none;
+    color:white;
+
+    border:1px solid white;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+header a:hover{
+
+    background:white;
+    color:black;
+
+}
+
+/* ===========================
+   JOIN
+=========================== */
+
+.join{
+
+    min-height:90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:80px 20px;
+
+}
+
+/* ===========================
+   FORM BOX
+=========================== */
+
+.join-box{
+
+    width:100%;
+    max-width:650px;
+
+    background:#181818;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.join-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(255,255,255,.08);
+
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+.join-box h1{
+
+    font-size:42px;
+    margin-bottom:15px;
+
+}
+
+.join-box p{
+
+    color:#bdbdbd;
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.join-box input,
+.join-box select{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:20px;
+
+    background:#222;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.join-box input:focus,
+.join-box select:focus{
+
+    outline:none;
+
+    border:1px solid white;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.join-box button{
+
+    width:100%;
+
+    padding:18px;
+
+    background:white;
+
+    color:black;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.join-box button:hover{
+
+    background:#d9d9d9;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   SUCCESS MESSAGE
+=========================== */
+
+#successMsg{
+
+    margin-top:25px;
+
+    color:#fff;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .join-box{
+
+        padding:30px 20px;
+
+    }
+
+    .join-box h1{
+
+        font-size:32px;
+
+    }
+
+    header{
+
+        padding:18px;
+
+    }
+
+    header h2{
+
+        font-size:24px;
+
+    }
+
+}

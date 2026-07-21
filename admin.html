@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FITZONE Admin Panel</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>FITZONE ADMIN</h2>
+
+<button id="logoutBtn">Logout</button>
+
+</header>
+
+<section class="dashboard">
+
+<div class="card">
+<h3>Total Users</h3>
+<h1 id="totalUsers">0</h1>
+</div>
+
+<div class="card">
+<h3>Memberships</h3>
+<h1 id="totalMembers">0</h1>
+</div>
+
+<div class="card">
+<h3>Payments</h3>
+<h1 id="totalPayments">0</h1>
+</div>
+
+<div class="card">
+<h3>Messages</h3>
+<h1 id="totalMessages">0</h1>
+</div>
+
+</section>
+
+<section class="table-box">
+
+<h2>Registered Users</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Email</th>
+
+</tr>
+
+</thead>
+
+<tbody id="userTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>
